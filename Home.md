@@ -16,6 +16,4 @@ Information on Cemac modules on ARC
 
 ## Further Information
 
-[User-Guide](User-Guide)
-[Developer-Guide](Developer-Guide)
-[Contributing](Contributing)
+[User-Guide](User-Guide) - [Developer-Guide](Developer-Guide) - [Contributing](Contributing)
