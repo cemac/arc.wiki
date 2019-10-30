@@ -14,6 +14,7 @@ This forwards on your github key to arc as earcemsu
 git commit --author="John Doe <john@doe.com>" -m "Impersonation is evil." 
 ```
 
+<hr>
 
 The cemac.sh will do the following:
 
